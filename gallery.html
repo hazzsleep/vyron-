@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery & Contact | Hazzz Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="info-page gallery-page">
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="info-header">
+
+        <div class="logo">
+            <a href="index.html">VQ</a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="background.html">Background</a>
+            <a href="education.html">Education</a>
+            <a href="experience.html">Experience</a>
+            <a href="gallery.html" class="active">Gallery / Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN GALLERY SECTION -->
+
+    <main class="memory-gallery-section">
+
+        <section class="memory-gallery-card">
+
+            <div class="memory-gallery-heading">
+
+                <p class="memory-eyebrow">Vyron · GALLERY</p>
+
+                <h1>My Gallery & Contact</h1>
+
+                <p>
+                    A collection of moments, experiences, and memories.
+                </p>
+
+            </div>
+
+
+            <!-- SLIDESHOW -->
+
+            <div class="memory-slideshow">
+
+                <div class="memory-slide-info">
+                    <span id="slide-counter">01 / 08</span>
+                    <span>MY MEMORIES</span>
+                </div>
+
+
+                <!-- PORTRAIT IMAGE -->
+
+                <div class="memory-image-frame">
+
+                    <img
+                        id="gallery-image"
+                        src="v3.jpeg"
+                        alt="Gallery memory"
+                        title="Click to view full image"
+                    >
+
+                </div>
+
+
+                <!-- CAPTION BELOW IMAGE -->
+
+                <div class="memory-caption">
+
+                    <h2 id="gallery-image-title">
+                        A Moment to Remember
+                    </h2>
+
+                    <p id="gallery-image-description">
+                        A special moment captured in time.
+                    </p>
+
+                </div>
+
+
+                <!-- SLIDESHOW CONTROLS -->
+
+                <div class="memory-controls">
+
+                    <button
+                        type="button"
+                        id="previous-slide"
+                        class="memory-nav-button"
+                    >
+                        ← Previous
+                    </button>
+
+
+                    <div class="memory-dots" id="gallery-dots">
+
+                        <button type="button" class="memory-dot active" aria-label="Show picture 1"></button>
+                        <button type="button" class="memory-dot" aria-label="Show picture 2"></button>
+                        <button type="button" class="memory-dot" aria-label="Show picture 3"></button>
+                        <button type="button" class="memory-dot" aria-label="Show picture 4"></button>
+                        <button type="button" class="memory-dot" aria-label="Show picture 5"></button>
+                        <button type="button" class="memory-dot" aria-label="Show picture 6"></button>
+                        <button type="button" class="memory-dot" aria-label="Show picture 7"></button>
+                        <button type="button" class="memory-dot" aria-label="Show picture 8"></button>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        id="next-slide"
+                        class="memory-nav-button"
+                    >
+                        Next →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="memory-contact-card">
+
+            <div class="memory-contact-heading">
+
+                <p>LET'S CONNECT</p>
+
+                <h2>Get in Touch</h2>
+
+                <span>
+                    Thank you for visiting my personal portfolio.
+                </span>
+
+            </div>
+
+
+            <div class="memory-contact-details">
+
+                <div class="memory-contact-item">
+
+                    <span>EMAIL</span>
+
+                    <a
+                        href="https://mail.google.com/mail/?view=cm&fs=1&to=2024432946@student.uitm.edu.my"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Email link
+                    </a>
+
+                </div>
+
+
+                <div class="memory-contact-item">
+
+                    <span>INSTAGRAM</span>
+
+                    <a
+                        href="https://www.instagram.com/youronlyvyron?avpt=bWt6NzR6Y29rdHVs&utm_source=qr"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Profile link
+                    </a>
+
+                </div>
+
+
+              
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- IMAGE LIGHTBOX -->
+
+    <div class="memory-lightbox" id="memory-lightbox">
+
+        <button
+            type="button"
+            class="lightbox-close"
+            id="lightbox-close"
+            aria-label="Close enlarged image"
+        >
+            &times;
+        </button>
+
+        <img id="lightbox-image" src="v3.jpeg" alt="Enlarged gallery photograph">
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© Created by Haziq Nulhakim. Portfolio Website</p>
+    </footer>
+
+
+    <!-- GALLERY JAVASCRIPT -->
+
+    <script>
+
+        const galleryPhotos = [
+
+            {
+                image: "v3.jpeg",
+                title: "A Moment to Remember",
+                description: "A special moment captured in time."
+            },
+
+            {
+                image: "v4.jpeg",
+                title: "Beautiful Memories",
+                description: "A memory that will always be special."
+            },
+
+            {
+                image: "beach.jpg",
+                title: "Life's Little Moments",
+                description: "Enjoying the little things in life."
+            },
+
+            {
+                image: "food together.jpg",
+                title: "An Unforgettable Experience",
+                description: "One of the moments worth remembering."
+            },
+
+            {
+                image: "v7.jpeg",
+                title: "Making Memories",
+                description: "Collecting memories along the journey."
+            },
+
+            {
+                image: "v5.jpeg",
+                title: "A Special Chapter",
+                description: "Another chapter of my personal journey."
+            },
+
+            {
+                image: "F1.jpeg",
+                title: "Moments Together",
+                description: "A photograph filled with memories."
+            },
+
+            {
+                image: "formal.jpg",
+                title: "The Journey Continues",
+                description: "Every picture tells a different story."
+            }
+
+        ];
+
+
+        let currentSlide = 0;
+        let slideshowTimer;
+
+
+        const galleryImage = document.getElementById("gallery-image");
+        const galleryTitle = document.getElementById("gallery-image-title");
+        const galleryDescription = document.getElementById("gallery-image-description");
+        const slideCounter = document.getElementById("slide-counter");
+
+        const dots = document.querySelectorAll(".memory-dot");
+
+        const previousButton = document.getElementById("previous-slide");
+        const nextButton = document.getElementById("next-slide");
+
+        const slideshow = document.querySelector(".memory-slideshow");
+
+        const lightbox = document.getElementById("memory-lightbox");
+        const lightboxImage = document.getElementById("lightbox-image");
+        const lightboxClose = document.getElementById("lightbox-close");
+
+
+        // DISPLAY PHOTO
+
+        function showSlide(index) {
+
+            currentSlide = (index + galleryPhotos.length) % galleryPhotos.length;
+
+            const photo = galleryPhotos[currentSlide];
+
+            galleryImage.classList.add("changing");
+
+            setTimeout(() => {
+
+                galleryImage.src = photo.image;
+                galleryImage.alt = photo.title;
+
+                galleryTitle.textContent = photo.title;
+                galleryDescription.textContent = photo.description;
+
+                slideCounter.textContent =
+                    String(currentSlide + 1).padStart(2, "0") +
+                    " / " +
+                    String(galleryPhotos.length).padStart(2, "0");
+
+                dots.forEach((dot, dotIndex) => {
+
+                    dot.classList.toggle(
+                        "active",
+                        dotIndex === currentSlide
+                    );
+
+                });
+
+                galleryImage.classList.remove("changing");
+
+            }, 180);
+
+        }
+
+
+        // NEXT PHOTO
+
+        function nextSlide() {
+
+            showSlide(currentSlide + 1);
+            restartSlideshow();
+
+        }
+
+
+        // PREVIOUS PHOTO
+
+        function previousSlide() {
+
+            showSlide(currentSlide - 1);
+            restartSlideshow();
+
+        }
+
+
+        // BUTTON EVENTS
+
+        nextButton.addEventListener("click", nextSlide);
+
+        previousButton.addEventListener("click", previousSlide);
+
+
+        // DOT NAVIGATION
+
+        dots.forEach((dot, index) => {
+
+            dot.addEventListener("click", () => {
+
+                showSlide(index);
+                restartSlideshow();
+
+            });
+
+        });
+
+
+        // AUTOMATIC SLIDESHOW
+
+        function startSlideshow() {
+
+            clearInterval(slideshowTimer);
+
+            slideshowTimer = setInterval(() => {
+
+                showSlide(currentSlide + 1);
+
+            }, 5000);
+
+        }
+
+
+        function restartSlideshow() {
+
+            startSlideshow();
+
+        }
+
+
+        // PAUSE ON HOVER
+
+        slideshow.addEventListener("mouseenter", () => {
+
+            clearInterval(slideshowTimer);
+
+        });
+
+
+        slideshow.addEventListener("mouseleave", () => {
+
+            startSlideshow();
+
+        });
+
+
+        // OPEN FULL IMAGE
+
+        galleryImage.addEventListener("click", () => {
+
+            lightboxImage.src = galleryPhotos[currentSlide].image;
+            lightboxImage.alt = galleryPhotos[currentSlide].title;
+
+            lightbox.classList.add("active");
+
+            clearInterval(slideshowTimer);
+
+        });
+
+
+        // CLOSE LIGHTBOX
+
+        function closeLightbox() {
+
+            lightbox.classList.remove("active");
+            startSlideshow();
+
+        }
+
+	
+        lightboxClose.addEventListener("click", closeLightbox);
+
+
+        lightbox.addEventListener("click", (event) => {
+
+            if (event.target === lightbox) {
+                closeLightbox();
+            }
+
+        });
+
+
+        document.addEventListener("keydown", (event) => {
+
+            if (event.key === "Escape" && lightbox.classList.contains("active")) {
+                closeLightbox();
+            }
+
+        });
+
+
+        // START GALLERY
+
+        showSlide(0);
+        startSlideshow();
+
+    </script>
+
+</body>
+</html>

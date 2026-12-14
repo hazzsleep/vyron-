@@ -1,0 +1,566 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Education | Hazzz Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="education-page">
+
+    <!-- ==========================================
+         NAVIGATION BAR
+    ========================================== -->
+
+    <header class="info-header">
+
+        <div class="logo">
+            <a href="index.html">VQ</a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="background.html">Background</a>
+            <a href="education.html" class="active">Education</a>
+            <a href="experience.html">Experience</a>
+            <a href="gallery.html">Gallery / Contact</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ==========================================
+             EDUCATION HERO SECTION
+        ========================================== -->
+
+        <section class="education-hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="education-intro">
+
+                <p class="small-title">MY EDUCATION JOURNEY</p>
+
+                <h1>MY ACADEMIC JOURNEY</h1>
+
+                <p class="hero-description">
+                    Education is a journey filled with knowledge,
+                    experiences and opportunities.
+
+                    Explore the different stages of my academic
+                    journey and the experiences that have shaped me.
+                </p>
+
+                <a href="#education-history" class="explore-button">
+                    Explore My Journey
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="ACA 1.jpeg"
+                     alt="My education journey">
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             EDUCATION HISTORY
+        ========================================== -->
+
+        <section class="education-history" id="education-history">
+
+            <div class="history-heading">
+
+                <p class="section-label">MY BACKGROUND</p>
+
+                <h2>MY EDUCATION HISTORY</h2>
+
+                <p>
+                    Every chapter has its own story.
+                    Click on a school to explore my journey.
+                </p>
+
+            </div>
+
+
+            <div class="education-cards">
+
+                <!-- PRIMARY SCHOOL -->
+
+                <div class="education-card"
+                     onclick="openEducation('primary')"
+                     onkeydown="handleEducationKey(event, 'primary')"
+                     role="button"
+                     tabindex="0"
+                     aria-label="View primary school story">
+
+                    <img src="S1.jpg" alt="Primary school">
+
+                    <div class="card-info">
+
+                        <span>01 | FIRST CHAPTER</span>
+
+                        <h3>Primary School</h3>
+
+                        <p>SJK C Hock Lam</p>
+
+                        <small>2013 - 2018</small>
+
+                        <p class="card-hint">CLICK TO EXPLORE ↗</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECONDARY SCHOOL -->
+
+                <div class="education-card"
+                     onclick="openEducation('secondary')"
+                     onkeydown="handleEducationKey(event, 'secondary')"
+                     role="button"
+                     tabindex="0"
+                     aria-label="View secondary school story">
+
+                    <img src="P1.jpg" alt="Secondary school">
+
+                    <div class="card-info">
+
+                        <span>02 | SECOND CHAPTER</span>
+
+                        <h3>Secondary School</h3>
+
+                        <p>SMK Kapit</p>
+
+                        <small>2019 - 2024</small>
+
+                        <p class="card-hint">CLICK TO EXPLORE ↗</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- UNIVERSITY -->
+
+                <div class="education-card"
+                     onclick="openEducation('university')"
+                     onkeydown="handleEducationKey(event, 'university')"
+                     role="button"
+                     tabindex="0"
+                     aria-label="View university story">
+
+                    <img src="U1.jpeg" alt="University">
+
+                    <div class="card-info">
+
+                        <span>03 | CURRENT CHAPTER</span>
+
+                        <h3>University</h3>
+
+                        <p>Universiti Teknologi MARA</p>
+
+                        <small>2024 - PRESENT</small>
+
+                        <p class="card-hint">CLICK TO EXPLORE ↗</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             ENLARGED FLIP CARD POPUP
+        ========================================== -->
+
+        <div class="education-popup"
+             id="educationPopup"
+             aria-hidden="true">
+
+            <div class="flip-card-container" id="flipCard">
+
+                <div class="flip-card-inner">
+
+
+                    <!-- FRONT SIDE -->
+
+                    <div class="flip-card-front">
+
+                        <button class="popup-close"
+                                id="closeEducationButton"
+                                type="button"
+                                aria-label="Close card">
+                            &times;
+                        </button>
+
+                        <img id="flipImage"
+                             src=""
+                             alt="School photograph">
+
+                        <div class="flip-front-info">
+
+                            <span id="flipLabel"></span>
+
+                            <h2 id="flipSchool"></h2>
+
+                            <p id="flipYear"></p>
+
+                            <button class="flip-button"
+                                    type="button"
+                                    onclick="flipEducation()">
+
+                                FLIP TO MY STORY ↗
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BACK SIDE -->
+
+                    <div class="flip-card-back">
+
+                        <p class="popup-label">
+                            MY PERSONAL STORY
+                        </p>
+
+                        <span class="story-number"
+                              id="storyLabel"></span>
+
+                        <h2 id="storyTitle"></h2>
+
+                        <p id="storyDescription"></p>
+
+                        <button class="flip-button"
+                                type="button"
+                                onclick="flipEducation()">
+
+                            ↶ BACK TO SCHOOL
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==========================================
+             MEMORABLE EXPERIENCES
+        ========================================== -->
+
+        <section class="education-memories">
+
+            <div class="history-heading">
+
+                <p class="section-label">BEYOND THE CLASSROOM</p>
+
+                <h2>MEMORABLE EXPERIENCES</h2>
+
+                <p>
+                    Learning is not only about lessons, but also
+                    about the experiences and memories along the way.
+                </p>
+
+            </div>
+
+
+            <div class="memory-grid">
+
+                <div class="memory-card">
+
+                    <span>01</span>
+
+                    <h3>School Memories</h3>
+
+                    <p>
+                        The moments, friendships and experiences
+                        that made my school life meaningful.
+                    </p>
+
+                </div>
+
+
+                <div class="memory-card">
+
+                    <span>02</span>
+
+                    <h3>New Experiences</h3>
+
+                    <p>
+                        Discovering new things, learning new skills
+                        and taking part in different activities.
+                    </p>
+
+                </div>
+
+
+                <div class="memory-card">
+
+                    <span>03</span>
+
+                    <h3>Personal Growth</h3>
+
+                    <p>
+                        Every experience has helped me become
+                        more confident and responsible.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             CLOSING SECTION
+        ========================================== -->
+
+        <section class="education-ending">
+
+            <p class="section-label">THE JOURNEY CONTINUES</p>
+
+            <h2>Always Learning, Always Growing.</h2>
+
+            <p>
+                Every step in my education has contributed to
+                who I am today. I look forward to gaining more
+                knowledge, experiences and opportunities in
+                the future.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <p>©Created by Haziq Nulhakim. Portfolio Website.</p>
+
+    </footer>
+
+
+    <!-- ==========================================
+         FLIP CARD JAVASCRIPT
+    ========================================== -->
+
+    <script>
+
+        // SCHOOL STORIES
+
+        const educationStories = {
+
+            primary: {
+
+                label: "01 | FIRST CHAPTER",
+
+                school: "Primary School",
+
+                year: "SJK C Hock Lam | 2013 - 2018",
+
+                image: "S1.jpg",
+
+                title: "My Primary School Years",
+
+                description:
+                    "My primary school years were an important part of my childhood. This was where I started building my educational foundation, making friends and learning new things. The experiences and memories from this period will always be a meaningful part of my journey."
+
+            },
+
+
+            secondary: {
+
+                label: "02 | SECOND CHAPTER",
+
+                school: "Secondary School",
+
+                year: "SMK Kapit | 2019 - 2024",
+
+                image: "P1.jpg",
+
+                title: "My Secondary School Years",
+
+                description:
+                    "My secondary school journey was a time of growth and discovery. I experienced new challenges, gained knowledge and developed important friendships. These years taught me to become more independent, responsible and confident."
+
+            },
+
+
+            university: {
+
+                label: "03 | CURRENT CHAPTER",
+
+                school: "University",
+
+                year: "Universiti Teknologi MARA | 2024 - Present",
+
+                image: "U1.jpeg",
+
+                title: "My University Journey",
+
+                description:
+                    "My university journey is a new chapter in my life. I am currently continuing my studies in Information Management. This experience allows me to gain new knowledge, develop my skills and prepare myself for future opportunities."
+
+            }
+
+        };
+
+
+        // OPEN SELECTED SCHOOL
+
+        function openEducation(school) {
+
+            const story = educationStories[school];
+
+            if (!story) return;
+
+            document.getElementById("flipLabel").textContent =
+                story.label;
+
+            document.getElementById("flipSchool").textContent =
+                story.school;
+
+            document.getElementById("flipYear").textContent =
+                story.year;
+
+            document.getElementById("flipImage").src =
+                story.image;
+
+            document.getElementById("flipImage").alt =
+                story.school;
+
+            document.getElementById("storyLabel").textContent =
+                story.label;
+
+            document.getElementById("storyTitle").textContent =
+                story.title;
+
+            document.getElementById("storyDescription").textContent =
+                story.description;
+
+
+            // RESET TO FRONT SIDE
+
+            document.getElementById("flipCard")
+                .classList.remove("flipped");
+
+
+            // SHOW POPUP
+
+            const popup = document.getElementById("educationPopup");
+
+            popup.classList.add("show");
+
+            popup.setAttribute("aria-hidden", "false");
+
+            document.body.style.overflow = "hidden";
+
+        }
+
+
+        // FLIP CARD
+
+        function flipEducation() {
+
+            document.getElementById("flipCard")
+                .classList.toggle("flipped");
+
+        }
+
+
+        // KEYBOARD SUPPORT
+
+        function handleEducationKey(event, school) {
+
+            if (event.key === "Enter" || event.key === " ") {
+
+                event.preventDefault();
+
+                openEducation(school);
+
+            }
+
+        }
+
+
+        // CLOSE POPUP
+
+        function closeEducation() {
+
+            const popup = document.getElementById("educationPopup");
+
+            popup.classList.remove("show");
+
+            popup.setAttribute("aria-hidden", "true");
+
+            document.getElementById("flipCard")
+                .classList.remove("flipped");
+
+            document.body.style.overflow = "";
+
+        }
+
+
+        // CLOSE BUTTON
+
+        document.getElementById("closeEducationButton")
+            .addEventListener("click", closeEducation);
+
+
+        // CLICK OUTSIDE CARD TO CLOSE
+
+        document.getElementById("educationPopup")
+            .addEventListener("click", function(event) {
+
+                if (event.target === this) {
+
+                    closeEducation();
+
+                }
+
+            });
+
+
+        // ESCAPE KEY
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+
+                closeEducation();
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>
